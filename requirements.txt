@@ -1,0 +1,19 @@
+fastapi==0.121.1
+uvicorn[standard]==0.38.0
+
+pydantic>=2.12.0
+pydantic-settings==2.12.0
+python-dotenv==1.2.1
+
+google-cloud-storage>=3.5.0
+google-cloud-aiplatform>=1.70.0
+
+requests==2.32.3
+faster-whisper==1.0.3
+
+# --- GPU / CUDA 12용 PyTorch & cuDNN wheel ---
+torch==2.7.0
+torchaudio==2.7.0
+
+# --- execstack 버그가 해결된 CTranslate2 버전 ---
+ctranslate2==4.6.0

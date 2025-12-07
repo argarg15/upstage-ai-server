@@ -1,0 +1,29 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual env
+.venv/
+venv/
+
+# Env / secrets
+.env
+
+# Service account keys (혹시 있을 경우)
+*service-account*.json
+*credentials*.json
+*key*.json
+
+# Test / output files
+out/
+
+# (나중에 생길 수 있는 모델/체크포인트)
+models/
+checkpoints/
+*.pt
+*.bin
+*.ckpt
+
+# macOS
+.DS_Store

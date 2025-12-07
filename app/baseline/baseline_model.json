@@ -1,0 +1,121 @@
+{
+  "model_type": "EB_partial_pooling_speed_grouped",
+  "files_used": [
+    "면접_news1_window.csv",
+    "면접_news2_window.csv",
+    "발표_pt1_window.csv",
+    "발표_pt2_window.csv",
+    "연설_anchor1_window.csv",
+    "연설_anchor2_window.csv",
+    "연설_anchor3_window.csv"
+  ],
+  "global": {
+    "mu_hat": 81.91495644599303,
+    "tau2_hat": 310.2779750669105,
+    "sigma2_within_bar": 367.7782600469463,
+    "pred_var": 678.0562351138568
+  },
+  "groups": {
+    "면접": {
+      "mu_hat_raw": 92.63662,
+      "tau2_hat_raw": 103.40784720964632,
+      "sigma2_within_bar_raw": 561.5670020615053,
+      "mu_hat": 86.20362186759581,
+      "tau2_hat": 227.52992392400486,
+      "sigma2_within_bar": 445.2937568527699,
+      "pred_var": 672.8236807767747,
+      "n_files": 2,
+      "alpha_blend": 0.4,
+      "file_level": [
+        {
+          "file": "면접_news1_window.csv",
+          "category": "면접",
+          "n": 71,
+          "mean": 105.29577464788733,
+          "var": 702.2969818913482,
+          "post_mean": 104.19057757744947
+        },
+        {
+          "file": "면접_news2_window.csv",
+          "category": "면접",
+          "n": 429,
+          "mean": 90.54151515151514,
+          "var": 420.83702223166244,
+          "post_mean": 90.56120346080529
+        }
+      ]
+    },
+    "발표": {
+      "mu_hat_raw": 74.15621301775148,
+      "tau2_hat_raw": 118.55330963875365,
+      "sigma2_within_bar_raw": 337.5365176514896,
+      "mu_hat": 78.81145907469642,
+      "tau2_hat": 233.5881088956478,
+      "sigma2_within_bar": 355.6815630887636,
+      "pred_var": 589.2696719844114,
+      "n_files": 2,
+      "alpha_blend": 0.4,
+      "file_level": [
+        {
+          "file": "발표_pt1_window.csv",
+          "category": "발표",
+          "n": 165,
+          "mean": 66.20866666666667,
+          "var": 345.55233845528454,
+          "post_mean": 66.34662387452983
+        },
+        {
+          "file": "발표_pt2_window.csv",
+          "category": "발표",
+          "n": 173,
+          "mean": 81.73624277456646,
+          "var": 329.5206968476946,
+          "post_mean": 81.61638349484565
+        }
+      ]
+    },
+    "연설": {
+      "mu_hat_raw": 73.08148387096774,
+      "tau2_hat_raw": 489.1724120699856,
+      "sigma2_within_bar_raw": 258.74692696754477,
+      "mu_hat": 77.4982201584804,
+      "tau2_hat": 399.72519356844805,
+      "sigma2_within_bar": 313.2625935072455,
+      "pred_var": 712.9877870756936,
+      "n_files": 3,
+      "alpha_blend": 0.5,
+      "file_level": [
+        {
+          "file": "연설_anchor1_window.csv",
+          "category": "연설",
+          "n": 64,
+          "mean": 97.15078125000001,
+          "var": 437.15293112599204,
+          "post_mean": 96.81932012929927
+        },
+        {
+          "file": "연설_anchor2_window.csv",
+          "category": "연설",
+          "n": 104,
+          "mean": 84.38326923076923,
+          "var": 223.0532241598207,
+          "post_mean": 84.33393364455641
+        },
+        {
+          "file": "연설_anchor3_window.csv",
+          "category": "연설",
+          "n": 142,
+          "mean": 53.95598591549297,
+          "var": 116.0346256168215,
+          "post_mean": 53.98788110507494
+        }
+      ]
+    }
+  },
+  "abs_dev_q80": 21.914854105840753,
+  "abs_dev_q90": 33.37223980756358,
+  "notes": {
+    "backoff": "Group parameters are blended toward global with alpha = n_files_g / (n_files_g + k_backoff).",
+    "stability": "abs_dev quantiles approximated from global predictive SD"
+  }
+}
